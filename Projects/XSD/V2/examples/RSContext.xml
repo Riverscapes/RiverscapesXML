@@ -370,7 +370,7 @@
               <Name>NHD Flowlines intersected with road, rail and ownership, segmented to 300m</Name>
               <MetaData>
                 <Meta name="Description">This polyline feeature class is the NETWORK300M featureclass intersected with road and rail crossings and ownership.</Meta>
-                <Meta name="SourceUrl" type="url">Layer generated from NHDPlusHR flowlines and transporation features</Meta>
+                <Meta name="SourceUrl" type="url">Layer generated from NHDPlusHR flowlines and transportation features</Meta>
                 <Meta name="ProductVersion"/>
                 <Meta name="DocsUrl" type="url">https://tools.riverscapes.net/rscontext/data.html#NETWORK300MCROSSINGS</Meta>
               </MetaData>
