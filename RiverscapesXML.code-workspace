@@ -74,8 +74,7 @@
       "redhat.vscode-xml",
       "unifiedjs.vscode-mdx",
       "yzhang.markdown-all-in-one",
-      "GitHub.copilot-chat",
-      "GitHub.copilot"
+      "GitHub.copilot-chat"
     ]
   }
 }

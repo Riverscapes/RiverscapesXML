@@ -83,7 +83,7 @@
           <Meta name="Description">Place Names</Meta>
         </Metadata>
       </Layer>
-      <Layer name="Transporation" type="wms"
+      <Layer name="Transportation" type="wms"
         url="https://carto.nationalmap.gov:443/arcgis/services/transportation/MapServer/WmsServer?">
         <Metadata>
           <Meta name="Description">USGS Roads and Railroads</Meta>
