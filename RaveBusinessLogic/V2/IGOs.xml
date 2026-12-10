@@ -281,6 +281,28 @@
           </Node>
         </Children>
       </Node>
+      <Node label="HUC10 Rollups of Metrics" xpath="Realizations/Realization">
+        <Children collapsed="true">
+          <Node label="Hectares of Valley Bottom per Kilometer" 
+          xpath="Datasets/Geopackage/Layers/Vector[@lyrName='huc10']" type="polygon"
+          id="area_per_length_ha_per_km" symbology="HUC10_hec_vb_km_rme3" />
+          <Node label="Historic Beaver Capacity (dams per km)" 
+          xpath="Datasets/Geopackage/Layers/Vector[@lyrName='huc10']" type="polygon"
+          id="historic_brat_capacity_per_km" symbology="HUC10_hist_brat_capacity_rme3" />
+          <Node label="Existing Beaver Capacity (dams per km)" 
+          xpath="Datasets/Geopackage/Layers/Vector[@lyrName='huc10']" type="polygon"
+          id="brat_capacity_per_km" symbology="HUC_brat_capacity_per_km" />
+          <Node label="Land Use - Proportion Developed or Agricultural" 
+          xpath="Datasets/Geopackage/Layers/Vector[@lyrName='huc10']" type="polygon"
+          id="prop_dev_or_ag" symbology="HUC10_prop_dev_or_ag" />
+          <Node label="Anthropogenic - Proportion Fragmented" 
+          xpath="Datasets/Geopackage/Layers/Vector[@lyrName='huc10']" type="polygon"
+          id="prop_fragmented" symbology="HUC10_prop_fragmented" />
+          <Node label="Land Use Intensity (average)"
+          xpath="Datasets/Geopackage/Layers/Vector[@lyrName='huc10']" type="polygon"
+          id="avg_land_use_intens" symbology="HUC10_avg_land_use_intens" />
+        </Children>
+      </Node>
       <Node label="Inputs" xpath="Realizations/Realization">
         <Children collapsed="true">
           <Node label="Area of Interest Extent" type="polygon"
